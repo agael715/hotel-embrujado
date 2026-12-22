@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "shell": 1,
+  "commit": "7af9e55ab6f44910e9ae77933f58fc35842b4ead",
+  "notes": "Hotel Embrujado 1.1: las respuestas se saben al abrir la noche, noches más exigentes y personajes animados",
+  "files": {
+    "css/estilo.css": {
+      "size": 11431,
+      "sha256": "b18c377998e1e3cfe765282164b2183781a13350fae87220bec99dd883fbb559"
+    },
+    "css/fuente.css": {
+      "size": 31351,
+      "sha256": "5202853a89658ec62fb1b26c8ce25f08bf91c329816b6e2bb1b56ec72d2e9329"
+    },
+    "index.html": {
+      "size": 2213,
+      "sha256": "6f49a905f52cf84f7af3e2a611780eec601f142786a9175ad33850b3429470e7"
+    },
+    "js/animacion.js": {
+      "size": 14274,
+      "sha256": "6ec5717f648aa24f50facaff4155247f719f31f2f5852739202bbf8f401bf052"
+    },
+    "js/dibujo.js": {
+      "size": 34134,
+      "sha256": "825873eaa207fabd7fa90a3529c0fbef1995ef591057545fa38cfb9236de94dc"
+    },
+    "js/juego.js": {
+      "size": 8021,
+      "sha256": "013d9c9997a1e6c39dc0b651f4f6b45241f261c61d30ccf4b57b3ac93318f0e3"
+    },
+    "js/monstruos.js": {
+      "size": 6833,
+      "sha256": "5b79ce1373b2c5b03095c37cc949c8d4838e9fd6ff7ed13ade36642df97efd48"
+    },
+    "js/noches.js": {
+      "size": 11533,
+      "sha256": "eb84f1270839f887af43295ef52603388330cdb9d7b1b00c4b70003edaef3d5d"
+    },
+    "js/reglas.js": {
+      "size": 7653,
+      "sha256": "e55a8ba358209ad98ad8a3b5f378b394944ff1533206fd1baa42a010ba1f11c8"
+    },
+    "js/sonido.js": {
+      "size": 4814,
+      "sha256": "3cca19cb0139e1f51733fb79f231a7852a8621adfb47e73f812eb7dd67670a61"
+    },
+    "js/ui.js": {
+      "size": 24929,
+      "sha256": "14b66989b08690cc2446c4d050ea9278977981c88e16ba4c7421a2e72f4b51fe"
+    },
+    "js/version.js": {
+      "size": 153,
+      "sha256": "2307312f7463fa2e9a72f2007b945132cee93262aa681f5d014d61e3e97faf79"
+    }
+  }
+}
