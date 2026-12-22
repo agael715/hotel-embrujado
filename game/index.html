@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Embrujado</title>
+  <link rel="stylesheet" href="css/fuente.css"><link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <canvas id="lienzo" aria-label="El hotel por dentro"></canvas>
+  <aside id="menu" class="lado">
+    <h1>Hotel <b>Embrujado</b></h1>
+    <p id="m-info"></p>
+    <button class="b oro" data-a="seguir" id="m-seguir"></button>
+    <button class="b" data-a="noches">Elegir noche</button>
+    <button class="b" data-a="diario" id="m-diario"></button>
+    <button class="b" data-a="sinfin" id="m-sinfin"></button>
+    <div class="dos"><button class="b" data-a="libro">Libro</button><button class="b" data-a="tienda">Decorar</button></div>
+    <button class="b chico" data-a="ajustes">Ajustes</button><span id="ver"></span>
+  </aside>
+  <aside id="juego" class="lado">
+    <header><button class="b chico" data-a="menu" aria-label="Volver al menú">◀</button><h2 id="j-t"></h2><span id="j-d"></span></header>
+    <div id="j-e"></div>
+    <div id="j-meta"><b id="j-p"></b><div id="barra"><i></i></div><div id="metas"></div></div>
+    <div id="j-g" class="bandeja"></div><div id="j-o" class="bandeja"></div>
+    <div id="ficha" aria-live="polite"></div>
+    <div id="acc"><button class="b chico" data-a="deshacer">Deshacer</button><button class="b chico" data-a="limpiar">Vaciar</button><button class="b chico" data-a="pista">Pista</button></div>
+    <button class="b oro" data-a="abrir" id="j-abrir">Abrir la noche</button>
+  </aside>
+  <aside id="final" class="lado"></aside>
+  <section id="hoja" class="hoja"><div class="marco"><button class="b chico cerrar" data-a="cerrar" aria-label="Cerrar">X</button><h2 id="h-t"></h2><div id="h-c"></div></div></section>
+  <div id="aviso" role="status"></div>
+  <script src="js/version.js"></script><script src="js/reglas.js"></script><script src="js/noches.js"></script><script src="js/monstruos.js"></script><script src="js/juego.js"></script><script src="js/animacion.js"></script><script src="js/dibujo.js"></script><script src="js/sonido.js"></script><script src="js/ui.js"></script>
+</body>
+</html>
